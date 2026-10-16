@@ -21,6 +21,8 @@ from dataclasses import dataclass
 from math import isqrt
 import random
 
+import utils.transport
+import utils.session
 BPS = 10_000
 MAX_SETS = 1_000_000_000_000_000  # 1e15 = 100M USDC (7 dp)
 MIN_PROB_BPS = 100
