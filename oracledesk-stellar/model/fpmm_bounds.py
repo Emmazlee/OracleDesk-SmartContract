@@ -29,6 +29,8 @@ from math import isqrt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fpmm_model as fm  # noqa: E402
 
+import utils.transport
+import utils.session
 BPS = fm.BPS
 FEES = (0, 1, 100, 1000)  # bps; 1000 is MAX_FEE_BPS in market-core
 USDC = 10_000_000
